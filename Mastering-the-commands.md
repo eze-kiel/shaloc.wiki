@@ -1,4 +1,4 @@
-In `shaloc`, there is 6 commands available, but not all have the same importance.
+In `shaloc`, there is 8 commands available, but not all have the same importance.
 
 ## Important commands
 
@@ -43,5 +43,15 @@ $ shaloc completion {bash,zsh,fish,powershell}
 ```
 $ shaloc decrypt file-to-decrypt.ext
 ```
+
+* `update`: This command allow you to update `shaloc`. To do so, you have some sub commands:
+
+  * `list` to list the versions available
+
+  * `latest` to update to the latest version
+
+  * `v1.1.0` (for example, you can specify whatever version you want that is available).
+
+* `version`: You can see the current version of your `shaloc`, as well as the build date.
 
 * `help`: This one displays... help.
