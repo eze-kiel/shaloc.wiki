@@ -30,7 +30,7 @@ Of course, it behaves as `wget` or `curl`, or even a browser. Feel free to use a
 
 The is few commands that are not very important.
 
-* `clean`: This commands wipes all the .zip files that are in /tmp.
+* `clean`: This commands wipes all the garbage created by `shaloc` in your temporary files default folder.
 
 * `completion`: This command generates shell completion. Its usage is:
 
